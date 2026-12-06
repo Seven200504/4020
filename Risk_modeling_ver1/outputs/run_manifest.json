@@ -1,0 +1,59 @@
+{
+  "timestamp_utc": "2026-12-06T04:10:08.095084+00:00",
+  "python_executable": "C:\\Users\\DELL\\Desktop\\CSC\\DDA3020\\venv_DDA3020\\Scripts\\python.exe",
+  "python_version": "3.11.5",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.2",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.7.2"
+  },
+  "seed": 4020,
+  "simulation_repetitions": 100,
+  "return_max_difference": 9.974659986866641e-17,
+  "factor_parameters": {
+    "k": 1,
+    "alpha": 0.0
+  },
+  "robust_factor_parameters": {
+    "common120_window60": {
+      "k": 3,
+      "alpha": 0.25
+    },
+    "common120_window120": {
+      "k": 1,
+      "alpha": 0.25
+    }
+  },
+  "robust_universe": {
+    "min": 67,
+    "max": 90
+  },
+  "period_month_counts": {
+    "test": 60,
+    "val": 71
+  },
+  "input_sha256": {
+    "D:\\Courses\\MAT\\STA4020\\Final_Project\\Return_modeling_ver7\\prediction_scores.csv": "988867a2e9fbbeecfae084efccff69f1da0c6aeb3cde9bd2d12435af57d7ae97",
+    "D:\\Courses\\MAT\\STA4020\\Final_Project\\CUHKSZ_Course_Data\\daily_adj_close_post_20260630.pkl": "0fbcf86a72e66763a991ed21d614b41c347111989164788e1240b1a5774b5177"
+  },
+  "code_sha256": {
+    "src\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src\\config.py": "e1b666f9ab53dacfcdb308a04c10990dbf4ba31259ab7ba504b4f6c59c13cf64",
+    "src\\data.py": "2b931ae93cce9f1e693a0ab5d462acd703dad533bfeeee7b7c01e05d6fe2ee2d",
+    "src\\estimators.py": "3f333d24b404c4e6ab5e1eb7bfa276102e177503a8095a20d5598da4362e5ac9",
+    "src\\evaluation.py": "98a95fda86aebaf95b0160aa9ea672b3a3a37f715ed05b1099750b31a9b0b91f",
+    "src\\reporting.py": "1024b55834afe3a363b9f785fa2f397ca04c4fa8657517a6785f45f8cd1c1209",
+    "src\\simulation.py": "361522a9438a2af9c1b9e5713ead9f161a2181620c90d77b402c0073cfc771f0"
+  },
+  "covariance_scale": "monthly simple-return covariance, denominator T-1",
+  "portfolio_selection": "EW plus A/B/C/D top20 and long20-short20",
+  "qis_reference": "oledoit/covShrinkage QIS.m version 01/2024",
+  "selection_rule": "validation average per-portfolio QLIKE rank; bias; simplicity",
+  "bootstrap": {
+    "block_months": 6,
+    "draws": 1000
+  },
+  "report_generated_utc": "2026-12-06T04:12:25.453203+00:00",
+  "reporting_source_sha256": "053fb1a714788fe5998b7b9cd94ddb5477079f783b02460256e8fe744dade1c6"
+}
